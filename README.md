@@ -26,7 +26,7 @@ From the dashboard visualizations and multi-attribute slicing of **1,535 patient
    - **Obese**: **5.47%** (84 patients)
    - **Takeaway**: Nearly **29% of the total cohort** is classified as Overweight or Obese, highlighting a critical population segment for preventive dietary and lifestyle intervention programs.
 
-3. **Demographic & Clinical Baseline**:
+3. ##Demographic & Clinical Baseline:
    - **Total Patient Population**: 1,535 patients
    - **Average Age**: 44.48 years
    - **Average BMI**: 22.97 $kg/m^2$
