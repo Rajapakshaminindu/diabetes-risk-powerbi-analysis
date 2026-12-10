@@ -1,0 +1,29 @@
+// Core DAX measures for the Diabetes Risk & Patient Health Analytics dashboard.
+// Assumes the imported table is named 'diabetes_risk'.
+
+Total Patients =
+DISTINCTCOUNT ( 'diabetes_risk'[patient_id] )
+
+Average Age =
+AVERAGE ( 'diabetes_risk'[age] )
+
+Average BMI =
+AVERAGE ( 'diabetes_risk'[bmi] )
+
+High Risk Patients =
+CALCULATE (
+    [Total Patients],
+    'diabetes_risk'[diabetes_risk] = "High"
+)
+
+High Risk Rate % =
+DIVIDE ( [High Risk Patients], [Total Patients], 0 )
+
+Overweight or Obese Patients =
+CALCULATE (
+    [Total Patients],
+    'diabetes_risk'[bmi_category] IN { "Overweight", "Obese" }
+)
+
+Overweight or Obese % =
+DIVIDE ( [Overweight or Obese Patients], [Total Patients], 0 )
