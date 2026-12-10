@@ -2,7 +2,7 @@
 
 An end-to-end Healthcare Business Intelligence and Data Analytics project built using **Microsoft Power BI**, **Power Query (M)**, **DAX**, and **Python**. This interactive dashboard investigates how patient lifestyle habits, physical activity levels, and clinical metrics correlate with diabetes risk across **15,000 patient records** spanning **18 Indian cities**.
 
----
+
 
 ## 📊 Interactive Dashboard Overview
 
